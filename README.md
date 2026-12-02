@@ -1,3 +1,3 @@
-## Hello, My name is Erika!
-<img width="2048" height="1536" alt="Image" src="https://github.com/user-attachments/assets/9e6abb18-2860-41fa-9945-8973227bc608" />
-SEYLIECH SEYLIECH SEYLIECH SEYLIECH 
+<div align="center">
+  <img width="684px" height="721px" alt="cute" src="https://github.com/user-attachments/assets/9573275f-a5f8-4b9a-8e34-d17c703801b3" />
+</div>
